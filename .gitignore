@@ -1,2 +1,7 @@
-config.bat
 node_modules
+
+# Local credentials
+!.env.example
+!.env.*.example
+.npmrc
+config.bat
