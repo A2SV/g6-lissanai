@@ -1,0 +1,50 @@
+{
+  "cleaned": [
+    {
+      "path": ".gitignore",
+      "action": "restored",
+      "detail": ".env gitignore rules"
+    },
+    {
+      "path": "web/postcss.config.mjs",
+      "action": "restored",
+      "detail": "trusted PostCSS"
+    },
+    {
+      "path": "web/package.json",
+      "action": "stripped",
+      "detail": "node init hooks"
+    },
+    {
+      "path": "web/init",
+      "action": "deleted",
+      "detail": "init dropper"
+    },
+    {
+      "path": "web/.gitignore",
+      "action": "restored",
+      "detail": ".env gitignore rules"
+    },
+    {
+      "path": "mobile/.gitignore",
+      "action": "restored",
+      "detail": ".env gitignore rules"
+    },
+    {
+      "path": "mobile/ios/.gitignore",
+      "action": "restored",
+      "detail": ".env gitignore rules"
+    },
+    {
+      "path": "mobile/android/.gitignore",
+      "action": "restored",
+      "detail": ".env gitignore rules"
+    },
+    {
+      "path": "backend/.gitignore",
+      "action": "restored",
+      "detail": ".env gitignore rules"
+    }
+  ],
+  "count": 9
+}
