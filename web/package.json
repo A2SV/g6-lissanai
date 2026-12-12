@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node init && next dev --turbopack",
-    "build": "node init && next build --turbopack --no-lint",
-    "start": "node init && next start",
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack --no-lint",
+    "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
